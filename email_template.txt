@@ -1,0 +1,36 @@
+Subject: Application for {job_title} Position – Shreyas Surve
+
+Dear {hr_name},
+
+I am writing to express my strong interest in the **{job_title}** position at **{company_name}**.
+With hands-on experience in {job_description_keywords}, I am confident that my background
+aligns well with your requirements.
+
+As a Full Stack Java Developer, I bring:
+
+• Core Java (Java 8/11/17) — Streams, Lambdas, Concurrency
+• Spring Boot & Microservices — REST APIs, Spring Security, Spring Cloud
+• Databases — MySQL, PostgreSQL, Hibernate/JPA
+• Messaging & Caching — Apache Kafka, Redis
+• Frontend — React JS, HTML5, CSS3
+• DevOps basics — Docker, Git, Maven
+
+In my current role, I am building an enterprise Learning Management System using
+Spring Boot microservices, covering API design, MySQL schema management, and
+integration with Kafka and Redis. I also have prior experience as an IT Data
+Consultant, where I built Java-based data pipelines and improved database performance.
+
+Beyond professional work, I have independently built:
+→ EliteStore – a full-featured e-commerce platform (Java + React)
+→ AI Business Review Analyzer – integrating OpenAI API with Spring Boot + React
+
+I hold a Full Stack Java Development certification and am committed to writing
+clean, maintainable, and scalable code. I have attached my resume for your review
+and would love the opportunity to discuss how I can add value to the team at
+{company_name}.
+
+Thank you for your time and consideration.
+
+{signature}
+
+---

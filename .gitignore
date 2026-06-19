@@ -1,0 +1,34 @@
+# Python virtual environment
+venv/
+.venv/
+ENV/
+
+# Python cache files
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node.js dependencies
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# Local settings / sensitive configs
+# (If you want to keep config.py on Github as a template, remove the comment.
+# But make sure config.py does NOT contain your real APP_PASSWORD!)
+# config.py
+
+# Database / CSV files
+applications.csv
+*.db
+*.sqlite
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
